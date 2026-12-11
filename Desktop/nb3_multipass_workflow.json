@@ -1,0 +1,38 @@
+{
+  "plugin_name": "nb3_multipass_workflow",
+  "version": "1.1.0",
+  "passes": {
+    "pass_1a": {
+      "lock_geometry": true,
+      "lighting": "even_neutral",
+      "remove_items": [
+        "NACS",
+        "witch-hunt group"
+      ],
+      "restore_surface": "natural background surface",
+      "exclude_new_objects": true
+    },
+    "pass_1b": {
+      "lock_geometry": true,
+      "lighting": "even_neutral",
+      "spacing_rule": "distinct_anchors_with_clear_gap",
+      "additions": []
+    },
+    "pass_2": {
+      "lock_geometry": true,
+      "preserve_texture": true,
+      "warm_source": {
+        "type": "lamp",
+        "position": "back-left",
+        "tone": "warm_soft"
+      },
+      "cool_source": {
+        "type": "ambient",
+        "level": "low_subdued",
+        "tone": "cool"
+      },
+      "shadow_falloff": "soft_gradual_feathered",
+      "edge_highlights": "subtle"
+    }
+  }
+}
